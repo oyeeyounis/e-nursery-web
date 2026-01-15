@@ -1,0 +1,85 @@
+# ===========================
+# Environment Configurations
+# ===========================
+.uv/
+.venv/
+uv.lock
+.env
+*.env
+!.env.example
+
+# ===========================
+# Python Bytecode and Compiled Files
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===========================
+# Django Specific Files
+# ===========================
+*.log
+local_settings.py
+db.sqlite3-journal
+
+# ===========================
+# helping components
+# ===========================
+static/
+docs/
+docs/*
+
+# ===========================
+# Media and Static Files
+# ===========================
+src/static/dist/
+src/static/images/categories/
+src/static/images/plants/
+src/media/
+src/static/videos/plants_in_home.mp4
+src/static/videos/plant_care_video.mp4
+
+
+# ===========================
+# Node Modules and Package Management
+# ===========================
+src/node_modules/
+src/package*.json
+
+# ===========================
+# Development Tools and Scripts
+# ===========================
+src/scripts/
+.vscode/
+
+# ===========================
+# Build Artifacts and Logs
+# ===========================
+dist/
+build/
+*.egg-info/
+logs/
+database_backups/
+
+# ===========================
+# Testing Artifacts and Temporary Files
+# ===========================
+.coverage
+.pytest_cache/
+tests/
+*.tmp
+*~
+
+# ===========================
+# OS Generated Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Local Use Directories
+# ===========================
+src/src/
+src/src/static/  # Corrected typo from 'staitc'
+.vercel
+src/werkzeug*
